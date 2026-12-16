@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nikita Buria – Unity Game Developer &amp; Full Stack Developer</title>
+<title>Nikita Buria – Unity Game Developer &amp; Junior Full Stack Developer</title>
 <meta name="description" content="Portfolio of Nikita Buria, Unity game developer and junior full stack developer (C#, Java, TypeScript).">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nikitaburia.github.io/">
-<meta property="og:title" content="Nikita Buria – Unity Game Developer &amp; Full Stack Developer">
+<meta property="og:title" content="Nikita Buria – Unity Game Developer &amp; Junior Full Stack Developer">
 <meta property="og:description" content="Unity / C# portfolio. Featured: Follow The Cat, a 2D action RPG built in Unity 6.">
 <meta property="og:image" content="https://nikitaburia.github.io/images/follow-the-cat.jpg">
 <meta property="og:image:width" content="1200">
@@ -159,7 +159,7 @@ window.addEventListener('DOMContentLoaded', () => {
     if(pos%4===0)note(48,next,.12,'sine',.42,true);if(pos%4===0||pos===10)note(root+(pos===8?12:0),next,.24,'triangle',.30);if(pos%4===2)note(89,next,.032,'triangle',.065);
     if(lead[pos]!==null)note(root+12+(lead[pos]===3&&bar!==0?4:lead[pos]),next,beat*1.8,'square',.075);step++;next+=beat;}}
   const video = document.querySelector('.video video');
-  let musicEnabled = true;
+  let musicEnabled = false;
 
   function syncMusic() {
     const watching = video && !video.paused && !video.ended && !video.error;
@@ -277,7 +277,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   <header>
     <h1>Nikita Buria</h1>
-    <p class="role">Unity Game Developer · Full Stack Developer</p>
+    <p class="role">Unity Game Developer · Junior Full Stack Developer</p>
     <p>I build games in Unity and C#, and web apps and tools in TypeScript and Java. Whatever I make, I focus on clean architecture, design patterns and performance, and I work with AI tools like Claude Code every day. I like making things that are fun and hard to put down 🙂</p>
     <div class="links">
       <a class="btn primary" href="#games">My games</a>
@@ -354,7 +354,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   <section id="fullstack">
     <h2>Full stack &amp; web</h2>
-    <p>The same habits I use in games (one job per class, clear data flow, tested code) carry over to the web and the back end.</p>
+    <p>The same habits I use in games (one job per class, clear data flow) carry over to the web and the back end.</p>
     <div class="grid">
       <div class="card">
         <h3>Front end</h3>
