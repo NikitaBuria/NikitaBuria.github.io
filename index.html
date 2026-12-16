@@ -304,8 +304,7 @@ window.addEventListener('DOMContentLoaded', () => {
       </div>
       <ul>
         <li><strong>Data-driven architecture:</strong> characters, enemies, items, loot tables, shop stock and tutorial steps are ScriptableObject assets, so new content needs no code changes</li>
-        <li><strong>OOP and interfaces:</strong> inheritance and abstract base classes for states, items and enemies (the boss extends the normal enemy and overrides only what's different); encapsulated fields with read-only properties; interfaces like IDamageable, IInteractable and ISaveable, so systems work with any object that implements them</li>
-        <li><strong>Design patterns:</strong> the State pattern for the player, enemies and boss; Observer events; object pools for enemies</li>
+        <li><strong>Design patterns:</strong> the State pattern for the player, enemies and boss; Observer events; interfaces for damage, interaction and saving; object pools for enemies</li>
         <li><strong>Event-driven systems:</strong> health, inventory, equipment and town progress raise events; the UI, audio and tutorial only listen and never change game data</li>
         <li><strong>Gameplay:</strong> combat with knockback and invincibility frames, a boss with super armor and minion summoning, loot, a shop and town restoration</li>
         <li><strong>UI:</strong> inventory with drag and drop, equipment slots, a hotbar, a shop and pause and settings menus</li>
