@@ -303,10 +303,13 @@ window.addEventListener('DOMContentLoaded', () => {
         <span class="tag">New Input System</span><span class="tag">Code by me · art made with Astra (AI tool)</span>
       </div>
       <ul>
-        <li>State machines for the player, enemies and a boss (super armor, minion summoning with object pooling)</li>
-        <li>Event-driven, decoupled systems: health and damage via interfaces, inventory with drag and drop, equipment, shop, town restoration</li>
-        <li>Versioned JSON save system with validation, safe writes and backup recovery; autosave on every scene door</li>
-        <li>ScriptableObject data for characters, enemies, items, loot tables and tutorial steps</li>
+        <li><strong>Data-driven architecture:</strong> characters, enemies, items, loot tables, shop stock and tutorial steps are ScriptableObject assets, so new content needs no code changes</li>
+        <li><strong>Design patterns:</strong> the State pattern for the player, enemies and boss; Observer events; interfaces for damage, interaction and saving; object pools for enemies</li>
+        <li><strong>Event-driven systems:</strong> health, inventory, equipment and town progress raise events; the UI, audio and tutorial only listen and never change game data</li>
+        <li><strong>Gameplay:</strong> combat with knockback and invincibility frames, a boss with super armor and minion summoning, loot, a shop and town restoration</li>
+        <li><strong>UI:</strong> inventory with drag and drop, equipment slots, a hotbar, a shop and pause and settings menus</li>
+        <li><strong>Save system:</strong> versioned JSON with validation, safe writes, backup recovery and migration of old saves; autosave on every scene door</li>
+        <li><strong>Optimisation:</strong> object pooling and reused buffers, so combat and spawning don't allocate memory every frame</li>
       </ul>
       <div class="links">
         <a class="btn primary" href="https://hahool69.itch.io/followthecat">Play on itch.io</a>
