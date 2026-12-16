@@ -304,12 +304,12 @@ window.addEventListener('DOMContentLoaded', () => {
       </div>
       <ul>
         <li><strong>Data-driven architecture:</strong> characters, enemies, items, loot tables, shop stock and tutorial steps are ScriptableObject assets, so new content needs no code changes</li>
-        <li><strong>Design patterns:</strong> the State pattern for the player, enemies and boss; Observer events; interfaces for damage, interaction and saving; object pools for enemies</li>
+        <li><strong>OOP and design patterns:</strong> inheritance, encapsulation and polymorphism across states, items and enemies, with interfaces like IDamageable, IInteractable and ISaveable; the State pattern for the player, enemies and boss; Observer events; object pools for enemies</li>
         <li><strong>Event-driven systems:</strong> health, inventory, equipment and town progress raise events; the UI, audio and tutorial only listen and never change game data</li>
-        <li><strong>Gameplay:</strong> combat with knockback and invincibility frames, a boss with super armor and minion summoning, loot, a shop and town restoration</li>
+        <li><strong>Gameplay:</strong> combat with knockback and invincibility frames, enemies that use raycasts to check line of sight before chasing the player, a boss with super armor and minion summoning, loot, a shop and town restoration</li>
         <li><strong>UI:</strong> inventory with drag and drop, equipment slots, a hotbar, a shop and pause and settings menus</li>
         <li><strong>Save system:</strong> versioned JSON with validation, safe writes, backup recovery and migration of old saves; autosave on every scene door</li>
-        <li><strong>Optimisation:</strong> object pooling and reused buffers, so combat and spawning don't allocate memory every frame</li>
+        <li><strong>Optimisation:</strong> optimised scripts with object pooling and reused buffers, so combat and spawning don't allocate memory every frame; sprite atlases to reduce draw calls; and I know how to use LODs for 3D scenes</li>
       </ul>
       <div class="links">
         <a class="btn primary" href="https://hahool69.itch.io/followthecat">Play on itch.io</a>
