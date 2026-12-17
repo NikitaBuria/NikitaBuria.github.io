@@ -300,15 +300,16 @@ window.addEventListener('DOMContentLoaded', () => {
       <p>Top-down 2D action RPG. Wake in a dark cave, follow a guide cat, fight through a dungeon, sell loot and restore an abandoned town, until the King Wisp drops the last piece the town needs.</p>
       <div class="tags">
         <span class="tag">Unity 6</span><span class="tag">C#</span><span class="tag">URP 2D</span>
-        <span class="tag">New Input System</span><span class="tag">Code by me · art made with Astra (AI tool)</span>
+        <span class="tag">New Input System</span><span class="tag">Cinemachine</span><span class="tag">Tilemaps</span><span class="tag">2D Lights</span><span class="tag">Animator</span><span class="tag">Audio Mixer</span><span class="tag">Code by me · art made with Astra (AI tool)</span>
       </div>
       <ul>
-        <li><strong>Data-driven architecture:</strong> characters, enemies, items, loot tables, shop stock and tutorial steps are ScriptableObject assets, so new content needs no code changes</li>
+        <li><strong>Data-driven architecture:</strong> characters, enemies, items, loot tables, shop stock and tutorial steps are ScriptableObject assets, and enemies, pickups and UI slots are reusable prefabs and prefab variants, so new content needs no code changes</li>
         <li><strong>OOP and design patterns:</strong> inheritance, encapsulation and polymorphism across states, items and enemies, with interfaces like IDamageable, IInteractable and ISaveable; finite state machines (State pattern) for the player, enemies and boss; object pools for enemies</li>
         <li><strong>Event-driven systems:</strong> built on the Observer pattern: health, inventory, equipment and town progress raise events, and the UI, audio and tutorial only listen and never change game data</li>
         <li><strong>Gameplay:</strong> combat with knockback and i-frames (invincibility frames) after a hit and during a dash, enemies that use raycasts to check line of sight before chasing the player, a boss with super armor and minion summoning, loot tables that roll each enemy's drops by chance, a shop and town restoration</li>
         <li><strong>UI:</strong> inventory with drag and drop, equipment slots, a hotbar, a shop and pause and settings menus</li>
         <li><strong>Save system:</strong> versioned JSON with validation, safe writes, backup recovery and migration of old saves; autosave on every scene door</li>
+        <li><strong>Tools and workflow:</strong> Git and GitHub for version control, with Git LFS for large art and audio files; a custom Unity menu of dev tools (add coins, give items, heal, god mode, restore buildings) and a custom inspector that shows each enemy's live state, target and health in Play mode</li>
         <li><strong>Optimisation:</strong> I use the Unity Profiler to find what slows a game down; optimised scripts with object pooling and reused buffers, so combat and spawning don't allocate memory every frame; sprite atlases to reduce draw calls; and I know how to use LODs for 3D scenes</li>
       </ul>
       <div class="links">
